@@ -70,7 +70,7 @@
     "git-diff": "file:packages/git-diff",
     "git-utils": "5.7.3",
     "github": "git+https://github.com/atom-remastered/github-fork.git",
-    "glob": "^15.0.0",
+    "glob": "^15.0.14",
     "go-to-line": "file:packages/go-to-line",
     "grammar-selector": "file:packages/grammar-selector",
     "grim": "2.0.3",
